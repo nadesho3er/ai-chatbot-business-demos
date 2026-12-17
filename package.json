@@ -1,0 +1,15 @@
+{
+  "name": "ai-chatbot-business-demos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "10 fictional business websites, each with its own rule-based chat assistant. Static site for GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "start": "node tests/static-server.mjs",
+    "test": "playwright test"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}

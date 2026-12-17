@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nadesho3er.github.io/ai-chatbot-business-demos/sitemap.xml
